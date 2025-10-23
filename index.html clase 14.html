@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sesión 14</title>
+    <style>
+        .navbar{
+            overflow: hidden;
+            background-color: rgb(42, 0, 77);
+            width: 100%;
+            
+
+        }
+        .navbar a{
+            float: left;
+            text-decoration: none;
+            font-size: 20px;
+            color: rgb(255, 208, 0);
+            text-align: center;
+            padding: 15px 16px;
+
+        }
+        .sub-menu{
+            float: left;
+            overflow: hidden;
+        }
+        .sub-menu .btn{
+            font-size: 20px;
+            outline: none;
+            color: rgb(200, 255, 0);
+            padding: 15px 16px;
+            background-color: inherit;
+            font-family: inherit;
+            border: none;
+            margin: 0;
+        }
+        .navbar a:hover, .sub-menu:hover, .btn{
+            background-color: rgb(145, 32, 88);
+        }
+        .contenido{
+            display: none;
+            position: absolute;
+            background-color: rgb(83, 69, 134);
+            min-width: 160px;
+            box-shadow: 0px 2px 16px 0px black;
+            z-index: 1;
+        }
+        .contenido a{
+            float: none;
+            padding: 15px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+        }
+        .sub-menu:hover .contenido{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+    <div class="navbar">
+        <a href="./index.html">Inicio</a>
+        <div class="sub-menu">
+            <button class="btn" href="#">Lenguajes</button>
+            <div class="contenido">
+                <a href="#">JavaScript</a>
+                <a href="#">HTML</a>
+                <a href="#">CSS</a>
+            </div>
+        </div>
+        <div class="sub-menu">
+            <button class="btn" href="#">Material de estudio</button>
+            <div class="contenido">
+                <a href="#">Videos</a>
+                <a href="#">Docs</a>
+                <a href="#">Ejemplos</a>
+            </div>
+        </div>
+        <a href="#">Contacto</a>
+    </div>
+    </nav>
+    <script src="./script.js"></script>
+</body>
+</html>
